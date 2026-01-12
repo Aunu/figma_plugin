@@ -1,0 +1,15 @@
+{
+  "name": "Angular Metadata Extractor",
+  "id": "angular-metadata-extractor",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+    "http://localhost:3001"
+  ],
+  "reasoning": "Local MCP server used for internal development workflows"
+  }
+}

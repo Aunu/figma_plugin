@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 16px;
+      background: #ffffff;
+      color: #333;
+    }
+
+    .header {
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    h1 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #000;
+    }
+
+    .subtitle {
+      font-size: 12px;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      flex: 1;
+      padding: 10px 16px;
+      background: #0066ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #0052cc;
+    }
+
+    button:active {
+      background: #0047b3;
+    }
+
+    button.secondary {
+      background: #f0f0f0;
+      color: #333;
+    }
+
+    button.secondary:hover {
+      background: #e0e0e0;
+    }
+
+    button:disabled {
+      background: #e0e0e0;
+      color: #999;
+      cursor: not-allowed;
+    }
+
+    .status {
+      padding: 12px;
+      background: #f5f5f5;
+      border-radius: 6px;
+      margin-bottom: 16px;
+      font-size: 12px;
+      display: none;
+    }
+
+    .status.visible {
+      display: block;
+    }
+
+    .status.loading {
+      background: #e3f2fd;
+      color: #1976d2;
+    }
+
+    .status.success {
+      background: #e8f5e9;
+      color: #388e3c;
+    }
+
+    .status.error {
+      background: #ffebee;
+      color: #d32f2f;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .tab {
+      padding: 8px 16px;
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      font-size: 13px;
+      color: #666;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab:hover {
+      color: #000;
+      background: #f5f5f5;
+    }
+
+    .tab.active {
+      color: #0066ff;
+      border-bottom-color: #0066ff;
+      background: none;
+    }
+
+    .tab-content {
+      display: none;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .metadata-section {
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      background: #e3f2fd;
+      color: #1976d2;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .metadata-item {
+      background: #f9f9f9;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .metadata-key {
+      font-weight: 600;
+      color: #666;
+      margin-bottom: 4px;
+    }
+
+    .metadata-value {
+      color: #333;
+      word-break: break-all;
+      font-family: 'Monaco', 'Courier New', monospace;
+      font-size: 11px;
+    }
+
+    pre {
+      background: #1e1e1e;
+      color: #d4d4d4;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 11px;
+      font-family: 'Monaco', 'Courier New', monospace;
+      line-height: 1.5;
+      margin-top: 8px;
+    }
+
+    .copy-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      background: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .copy-button:hover {
+      background: #e0e0e0;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: #999;
+    }
+
+    .empty-state-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+      opacity: 0.3;
+    }
+
+    .tree-item {
+      margin-left: 16px;
+      padding: 4px;
+      border-left: 1px solid #e0e0e0;
+    }
+
+    .tree-node {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      margin: 2px 0;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .tree-node:hover {
+      background: #f5f5f5;
+    }
+
+    .tree-icon {
+      opacity: 0.5;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .stat-card {
+      background: #f9f9f9;
+      padding: 12px;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0066ff;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f0f0f0;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #ccc;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🔍 Metadata Extractor</h1>
+    <div class="subtitle">
+      Extract complete design metadata from selected Figma elements
+    </div>
+  </div>
+
+  <div class="button-group">
+    <button id="extract-btn">Extract Metadata</button>
+    <button id="close-btn" class="secondary">Close</button>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <div id="content-area">
+    <div class="empty-state">
+      <div class="empty-state-icon">📦</div>
+      <p>Select a frame or component and click<br><strong>Extract Metadata</strong></p>
+    </div>
+  </div>
+
+  <div id="metadata-container" style="display: none;">
+    <div class="stats-grid" id="stats-grid"></div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="structure">🏗️ Structure</button>
+      <button class="tab" data-tab="tokens">🎨 Tokens</button>
+      <button class="tab" data-tab="components">🧩 Components</button>
+      <button class="tab" data-tab="semantic">🔖 Semantic</button>
+      <button class="tab" data-tab="domain">💼 Domain</button>
+      <button class="tab" data-tab="json">📋 JSON</button>
+    </div>
+
+    <div id="tab-structure" class="tab-content active"></div>
+    <div id="tab-tokens" class="tab-content"></div>
+    <div id="tab-components" class="tab-content"></div>
+    <div id="tab-semantic" class="tab-content"></div>
+    <div id="tab-domain" class="tab-content"></div>
+    <div id="tab-json" class="tab-content"></div>
+  </div>
+
+  <script>
+    let currentMetadata = null;
+
+    // Tab switching
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const tabName = tab.dataset.tab;
+        
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        
+        tab.classList.add('active');
+        document.getElementById(`tab-${tabName}`).classList.add('active');
+      });
+    });
+
+    // Extract metadata
+    document.getElementById('extract-btn').addEventListener('click', () => {
+      parent.postMessage({ pluginMessage: { type: 'extract-metadata' } }, '*');
+    });
+
+    // Close plugin
+    document.getElementById('close-btn').addEventListener('click', () => {
+      parent.postMessage({ pluginMessage: { type: 'close' } }, '*');
+    });
+
+    // Handle messages from plugin
+    window.onmessage = (event) => {
+      const msg = event.data.pluginMessage;
+
+      if (msg.type === 'extracting') {
+        showStatus(msg.message, 'loading');
+      }
+
+      if (msg.type === 'metadata-extracted') {
+        currentMetadata = msg.metadata;
+        hideStatus();
+        displayMetadata(msg.metadata);
+      }
+
+      if (msg.type === 'error') {
+        showStatus(msg.message, 'error');
+      }
+    };
+
+    function showStatus(message, type) {
+      const status = document.getElementById('status');
+      status.textContent = message;
+      status.className = `status visible ${type}`;
+    }
+
+    function hideStatus() {
+      document.getElementById('status').classList.remove('visible');
+    }
+
+    function displayMetadata(metadata) {
+      document.getElementById('content-area').style.display = 'none';
+      document.getElementById('metadata-container').style.display = 'block';
+
+      displayStats(metadata);
+      displayStructure(metadata.structure);
+      displayTokens(metadata.designTokens);
+      displayComponents(metadata.components);
+      displaySemantic(metadata.semanticUI);
+      displayDomain(metadata.domainIntent);
+      displayJSON(metadata);
+    }
+
+    function displayStats(metadata) {
+      const stats = document.getElementById('stats-grid');
+      
+      const colorCount = metadata.designTokens.colors.length;
+      const componentCount = metadata.components.length;
+      const formFieldCount = metadata.domainIntent.formFields.length;
+      const nodeCount = countNodes(metadata.structure);
+
+      stats.innerHTML = `
+        <div class="stat-card">
+          <div class="stat-value">${nodeCount}</div>
+          <div class="stat-label">Nodes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">${colorCount}</div>
+          <div class="stat-label">Colors</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">${componentCount}</div>
+          <div class="stat-label">Components</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">${formFieldCount}</div>
+          <div class="stat-label">Form Fields</div>
+        </div>
+      `;
+    }
+
+    function countNodes(structure) {
+      let count = 1;
+      if (structure.children) {
+        structure.children.forEach(child => {
+          count += countNodes(child);
+        });
+      }
+      return count;
+    }
+
+    function displayStructure(structure) {
+      const container = document.getElementById('tab-structure');
+      container.innerHTML = `
+        <div class="metadata-section">
+          <div class="section-title">
+            Hierarchy Tree
+            <span class="badge">Depth: ${getMaxDepth(structure)}</span>
+          </div>
+          ${renderTree(structure)}
+        </div>
+      `;
+    }
+
+    function renderTree(node, depth = 0) {
+      const autoLayout = node.autoLayout ? `🔄 ${node.autoLayout.mode}` : '';
+      const variant = node.variantProperties ? `🎯 ${Object.keys(node.variantProperties).length} variants` : '';
+      
+      let html = `
+        <div class="tree-item">
+          <div class="tree-node">
+            <span class="tree-icon">${getNodeIcon(node.type)}</span>
+            <strong>${node.name}</strong>
+            <span style="color: #999; font-size: 11px;">${node.type}</span>
+            ${autoLayout ? `<span style="color: #0066ff; font-size: 11px;">${autoLayout}</span>` : ''}
+            ${variant ? `<span style="color: #ff6600; font-size: 11px;">${variant}</span>` : ''}
+          </div>
+      `;
+
+      if (node.children && node.children.length > 0) {
+        node.children.forEach(child => {
+          html += renderTree(child, depth + 1);
+        });
+      }
+
+      html += '</div>';
+      return html;
+    }
+
+    function getNodeIcon(type) {
+      const icons = {
+        FRAME: '📦',
+        GROUP: '📁',
+        TEXT: '📝',
+        RECTANGLE: '⬜',
+        ELLIPSE: '⭕',
+        COMPONENT: '🧩',
+        INSTANCE: '🔗',
+        VECTOR: '✏️',
+      };
+      return icons[type] || '📄';
+    }
+
+    function getMaxDepth(node, currentDepth = 0) {
+      if (!node.children || node.children.length === 0) {
+        return currentDepth;
+      }
+      return Math.max(...node.children.map(child => getMaxDepth(child, currentDepth + 1)));
+    }
+
+    function displayTokens(tokens) {
+      const container = document.getElementById('tab-tokens');
+      
+      let html = '';
+
+      if (tokens.colors.length > 0) {
+        html += `
+          <div class="metadata-section">
+            <div class="section-title">
+              Colors <span class="badge">${tokens.colors.length}</span>
+            </div>
+            ${tokens.colors.slice(0, 10).map(color => `
+              <div class="metadata-item">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                  <div style="width: 24px; height: 24px; background: ${color.value}; border-radius: 4px; border: 1px solid #ccc;"></div>
+                  <div>
+                    <div class="metadata-key">${color.name}</div>
+                    <div class="metadata-value">${color.value}</div>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (tokens.typography.length > 0) {
+        html += `
+          <div class="metadata-section">
+            <div class="section-title">
+              Typography <span class="badge">${tokens.typography.length}</span>
+            </div>
+            ${tokens.typography.slice(0, 5).map(typo => `
+              <div class="metadata-item">
+                <div class="metadata-key">${typo.name}</div>
+                <div class="metadata-value">
+                  ${typo.fontFamily} • ${typo.fontSize}px • ${typo.fontWeight}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (tokens.spacing.length > 0) {
+        html += `
+          <div class="metadata-section">
+            <div class="section-title">
+              Spacing <span class="badge">${tokens.spacing.length}</span>
+            </div>
+            ${tokens.spacing.slice(0, 5).map(space => `
+              <div class="metadata-item">
+                <div class="metadata-key">${space.name}</div>
+                <div class="metadata-value">${space.value}${space.unit} (${space.usage})</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      container.innerHTML = html || '<p style="color: #999; text-align: center; padding: 20px;">No design tokens found</p>';
+    }
+
+    function displayComponents(components) {
+      const container = document.getElementById('tab-components');
+      
+      const instances = components.filter(c => c.componentType === 'instance');
+      
+      let html = `
+        <div class="metadata-section">
+          <div class="section-title">
+            Component Instances <span class="badge">${instances.length}</span>
+          </div>
+          ${instances.slice(0, 10).map(comp => `
+            <div class="metadata-item">
+              <div class="metadata-key">${comp.nodeName}</div>
+              <div class="metadata-value">
+                Component: ${comp.componentName || 'Unknown'}<br>
+                ${comp.variantProperties ? `Variants: ${JSON.stringify(comp.variantProperties)}` : ''}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      container.innerHTML = html;
+    }
+
+    function displaySemantic(semanticMappings) {
+      const container = document.getElementById('tab-semantic');
+      
+      let html = `
+        <div class="metadata-section">
+          <div class="section-title">
+            Semantic UI Mappings <span class="badge">${semanticMappings.length}</span>
+          </div>
+          ${semanticMappings.slice(0, 15).map(semantic => `
+            <div class="metadata-item">
+              <div class="metadata-key">${semantic.nodeName}</div>
+              <div class="metadata-value">
+                HTML: &lt;${semantic.htmlElement}&gt;<br>
+                Type: ${semantic.semanticType}
+                ${semantic.ariaRole ? `<br>ARIA: ${semantic.ariaRole}` : ''}
+                ${semantic.interactionType ? `<br>Interaction: ${semantic.interactionType}` : ''}
+                <br>Confidence: ${(semantic.confidence * 100).toFixed(0)}%
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      container.innerHTML = html;
+    }
+
+    function displayDomain(domain) {
+      const container = document.getElementById('tab-domain');
+      
+      let html = `
+        <div class="metadata-section">
+          <div class="section-title">Business Context</div>
+          <div class="metadata-item">
+            <div class="metadata-key">Domain</div>
+            <div class="metadata-value">${domain.businessContext.domain}</div>
+          </div>
+          ${domain.businessContext.crudOperation ? `
+            <div class="metadata-item">
+              <div class="metadata-key">CRUD Operation</div>
+              <div class="metadata-value">${domain.businessContext.crudOperation}</div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+
+      if (domain.formFields.length > 0) {
+        html += `
+          <div class="metadata-section">
+            <div class="section-title">
+              Form Fields <span class="badge">${domain.formFields.length}</span>
+            </div>
+            ${domain.formFields.map(field => `
+              <div class="metadata-item">
+                <div class="metadata-key">${field.fieldName}</div>
+                <div class="metadata-value">
+                  Type: ${field.fieldType}<br>
+                  ${field.label ? `Label: ${field.label}<br>` : ''}
+                  ${field.required ? 'Required: Yes<br>' : ''}
+                  ${field.validation.length > 0 ? `Validation: ${field.validation.join(', ')}` : ''}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      if (domain.variables.length > 0) {
+        html += `
+          <div class="metadata-section">
+            <div class="section-title">
+              Variables <span class="badge">${domain.variables.length}</span>
+            </div>
+            ${domain.variables.slice(0, 10).map(variable => `
+              <div class="metadata-item">
+                <div class="metadata-key">${variable.suggestedVariableName}</div>
+                <div class="metadata-value">
+                  Type: ${variable.variableType} (${variable.dataType})<br>
+                  Node: ${variable.nodeName}
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      container.innerHTML = html;
+    }
+
+    function displayJSON(metadata) {
+      const container = document.getElementById('tab-json');
+      
+      container.innerHTML = `
+        <button class="copy-button" onclick="copyJSON()">
+          📋 Copy JSON
+        </button>
+        <pre>${JSON.stringify(metadata, null, 2)}</pre>
+      `;
+    }
+
+    function copyJSON() {
+      if (currentMetadata) {
+        const json = JSON.stringify(currentMetadata, null, 2);
+        navigator.clipboard.writeText(json).then(() => {
+          alert('JSON copied to clipboard!');
+        });
+      }
+    }
+  </script>
+</body>
+</html>

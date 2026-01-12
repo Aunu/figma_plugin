@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 12px;
+      background: #ffffff;
+    }
+    h2 {
+      margin: 0 0 16px 0;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #0d99ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    button:hover {
+      background: #0b87e6;
+    }
+    button:active {
+      background: #0a78cc;
+    }
+    button.secondary {
+      background: #f0f0f0;
+      color: #333;
+    }
+    button.secondary:hover {
+      background: #e0e0e0;
+    }
+    .info {
+      padding: 12px;
+      background: #f7f7f7;
+      border-radius: 6px;
+      margin-bottom: 16px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #666;
+    }
+    #output {
+      margin-top: 16px;
+      padding: 12px;
+      background: #f7f7f7;
+      border-radius: 6px;
+      max-height: 300px;
+      overflow-y: auto;
+      font-family: 'Monaco', 'Courier New', monospace;
+      font-size: 10px;
+      white-space: pre-wrap;
+      word-break: break-all;
+      display: none;
+    }
+    #output.show {
+      display: block;
+    }
+    .status {
+      padding: 8px 12px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      font-size: 11px;
+      display: none;
+    }
+    .status.show {
+      display: block;
+    }
+    .button-group {
+      display: flex;
+      gap: 8px;
+    }
+    .button-group button {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <h2>Extract Figma Metadata</h2>
+  
+  <div class="info">
+    Select frames/components or leave unselected to extract the entire page. The metadata will be formatted for Angular code generation.
+  </div>
+
+  <button id="extract">Extract Metadata</button>
+  
+  <div class="status" id="status">Metadata extracted successfully!</div>
+
+  <div id="output"></div>
+
+  <div class="button-group" id="actions" style="display: none;">
+    <button class="secondary" id="copy">Copy JSON</button>
+    <button class="secondary" id="download">Download</button>
+  </div>
+
+  <button class="secondary" id="close" style="margin-top: 8px;">Close</button>
+
+  <script>
+    let currentMetadata = null;
+
+    document.getElementById('extract').addEventListener('click', () => {
+      parent.postMessage({ pluginMessage: { type: 'extract-metadata' } }, '*');
+    });
+
+    document.getElementById('copy').addEventListener('click', () => {
+      if (currentMetadata) {
+        const json = JSON.stringify(currentMetadata, null, 2);
+        navigator.clipboard.writeText(json).then(() => {
+          showStatus('Copied to clipboard!');
+        });
+      }
+    });
+
+    document.getElementById('download').addEventListener('click', () => {
+      if (currentMetadata) {
+        const json = JSON.stringify(currentMetadata, null, 2);
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'figma-metadata.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        showStatus('Downloaded successfully!');
+      }
+    });
+
+    document.getElementById('close').addEventListener('click', () => {
+      parent.postMessage({ pluginMessage: { type: 'close' } }, '*');
+    });
+
+    function showStatus(message) {
+      const status = document.getElementById('status');
+      status.textContent = message;
+      status.classList.add('show');
+      setTimeout(() => {
+        status.classList.remove('show');
+      }, 2000);
+    }
+
+    window.onmessage = (event) => {
+      const msg = event.data.pluginMessage;
+      
+      if (msg.type === 'metadata-extracted') {
+        currentMetadata = msg.data;
+        const output = document.getElementById('output');
+        output.textContent = JSON.stringify(msg.data, null, 2);
+        output.classList.add('show');
+        document.getElementById('actions').style.display = 'flex';
+        showStatus('Metadata extracted successfully!');
+      }
+    };
+  </script>
+</body>
+</html>

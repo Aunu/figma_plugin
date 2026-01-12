@@ -1,0 +1,3287 @@
+{
+  "type": "selection",
+  "nodes": [
+    {
+      "id": "1:606",
+      "name": "Activity View - iPad",
+      "type": "INSTANCE",
+      "visible": true,
+      "x": -293,
+      "y": -387,
+      "width": 402,
+      "height": 674,
+      "layoutMode": "NONE",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisSizingMode": "FIXED",
+      "paddingLeft": 0,
+      "paddingRight": 0,
+      "paddingTop": 0,
+      "paddingBottom": 0,
+      "itemSpacing": 0,
+      "layoutAlign": "INHERIT",
+      "cornerRadius": 0,
+      "children": [
+        {
+          "id": "I1:606;128:61117",
+          "name": "Popover",
+          "type": "INSTANCE",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 674,
+          "layoutMode": "NONE",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "itemSpacing": 0,
+          "layoutAlign": "INHERIT",
+          "cornerRadius": 0,
+          "children": [
+            {
+              "id": "I1:606;128:61117;513:95249",
+              "name": "Background",
+              "type": "FRAME",
+              "visible": true,
+              "x": 0,
+              "y": 0,
+              "width": 402,
+              "height": 674,
+              "layoutMode": "NONE",
+              "primaryAxisSizingMode": "AUTO",
+              "counterAxisSizingMode": "FIXED",
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "layoutAlign": "INHERIT",
+              "cornerRadius": 13,
+              "children": [
+                {
+                  "id": "I1:606;128:61117;513:95250",
+                  "name": "Material",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "x": 0,
+                  "y": 0,
+                  "width": 402,
+                  "height": 674,
+                  "layoutMode": "NONE",
+                  "primaryAxisSizingMode": "AUTO",
+                  "counterAxisSizingMode": "FIXED",
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "itemSpacing": 0,
+                  "layoutAlign": "INHERIT",
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;128:61117;513:95250;510:79116",
+                      "name": "Thick",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 0,
+                      "y": 0,
+                      "width": 402,
+                      "height": 674,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 153,
+                            "g": 153,
+                            "b": 153
+                          },
+                          "opacity": 0.9700000286102295
+                        },
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 92,
+                            "g": 92,
+                            "b": 92
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "cornerRadius": 0,
+                      "children": [],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ],
+                  "mainComponent": "getMainComponentAsync",
+                  "constraints": {
+                    "horizontal": "STRETCH",
+                    "vertical": "STRETCH"
+                  }
+                }
+              ],
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              }
+            },
+            {
+              "id": "I1:606;128:61117;513:95437",
+              "name": "Arrow",
+              "type": "VECTOR",
+              "visible": true,
+              "x": 177,
+              "y": 674.0012817382812,
+              "width": 47,
+              "height": 12.998725891113281,
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": {
+                    "r": 255,
+                    "g": 0,
+                    "b": 0
+                  },
+                  "opacity": 1
+                }
+              ],
+              "constraints": {
+                "horizontal": "CENTER",
+                "vertical": "MAX"
+              }
+            },
+            {
+              "id": "I1:606;128:61117;513:95441",
+              "name": "Material",
+              "type": "GROUP",
+              "visible": true,
+              "x": 177,
+              "y": 674,
+              "width": 47,
+              "height": 13
+            }
+          ],
+          "mainComponent": "getMainComponentAsync",
+          "constraints": {
+            "horizontal": "STRETCH",
+            "vertical": "STRETCH"
+          }
+        },
+        {
+          "id": "I1:606;491:54736",
+          "name": "Panel UI",
+          "type": "FRAME",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "width": 402,
+          "height": 674,
+          "layoutMode": "NONE",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "FIXED",
+          "paddingLeft": 0,
+          "paddingRight": 0,
+          "paddingTop": 0,
+          "paddingBottom": 0,
+          "itemSpacing": 0,
+          "layoutAlign": "INHERIT",
+          "cornerRadius": 13,
+          "children": [
+            {
+              "id": "I1:606;3176:18419",
+              "name": "Activity View",
+              "type": "INSTANCE",
+              "visible": true,
+              "x": 0,
+              "y": 0,
+              "width": 402,
+              "height": 832,
+              "layoutMode": "VERTICAL",
+              "primaryAxisSizingMode": "AUTO",
+              "counterAxisSizingMode": "FIXED",
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 0,
+              "paddingBottom": 24,
+              "itemSpacing": 0,
+              "layoutAlign": "INHERIT",
+              "cornerRadius": 0,
+              "children": [
+                {
+                  "id": "I1:606;3176:18419;3176:15062",
+                  "name": "Materials",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "x": -3.552713678800501e-15,
+                  "y": 0,
+                  "width": 402,
+                  "height": 832,
+                  "layoutMode": "NONE",
+                  "primaryAxisSizingMode": "AUTO",
+                  "counterAxisSizingMode": "FIXED",
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "itemSpacing": 0,
+                  "layoutAlign": "INHERIT",
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;3176:18419;3176:15062;510:79116",
+                      "name": "Thick",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 0,
+                      "y": 0,
+                      "width": 402,
+                      "height": 832,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 153,
+                            "g": 153,
+                            "b": 153
+                          },
+                          "opacity": 0.9700000286102295
+                        },
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 92,
+                            "g": 92,
+                            "b": 92
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "cornerRadius": 0,
+                      "children": [],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "SCALE",
+                        "vertical": "SCALE"
+                      }
+                    }
+                  ],
+                  "mainComponent": "getMainComponentAsync",
+                  "constraints": {
+                    "horizontal": "STRETCH",
+                    "vertical": "STRETCH"
+                  }
+                },
+                {
+                  "id": "I1:606;3176:18419;3176:15466",
+                  "name": "Header",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "x": 0,
+                  "y": 0,
+                  "width": 402,
+                  "height": 96,
+                  "layoutMode": "HORIZONTAL",
+                  "primaryAxisSizingMode": "FIXED",
+                  "counterAxisSizingMode": "AUTO",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                  "paddingTop": 20,
+                  "paddingBottom": 7,
+                  "itemSpacing": 15,
+                  "layoutAlign": "STRETCH",
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 84,
+                        "g": 84,
+                        "b": 86
+                      },
+                      "opacity": 0.3400000035762787
+                    }
+                  ],
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;3176:18419;3176:15466;127:59118",
+                      "name": "Thumbnail",
+                      "type": "RECTANGLE",
+                      "visible": true,
+                      "x": 16,
+                      "y": 20,
+                      "width": 60,
+                      "height": 60,
+                      "fills": [
+                        {
+                          "type": "IMAGE",
+                          "opacity": 1,
+                          "scaleMode": "FILL"
+                        }
+                      ],
+                      "strokes": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0
+                          },
+                          "opacity": 0.15000000596046448
+                        }
+                      ],
+                      "strokeWeight": 0.5,
+                      "cornerRadius": 7.5,
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15466;3176:16567",
+                      "name": "Title and Subtitle",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 91,
+                      "y": 20,
+                      "width": 250,
+                      "height": 69,
+                      "layoutMode": "VERTICAL",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15466;127:59117",
+                          "name": "Title",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 241,
+                          "height": 20,
+                          "characters": "Title",
+                          "fontSize": 15,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "LEFT",
+                          "textAlignVertical": "CENTER",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15466;2831:14948",
+                          "name": "Subtitle 1",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": 0,
+                          "y": 20,
+                          "width": 215,
+                          "height": 18,
+                          "characters": "Subtitle 1",
+                          "fontSize": 13,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "LEFT",
+                          "textAlignVertical": "CENTER",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 60,
+                                "g": 60,
+                                "b": 67
+                              },
+                              "opacity": 0.6000000238418579
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15466;489:46113",
+                          "name": "Menu",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 0,
+                          "y": 38,
+                          "width": 137,
+                          "height": 31,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "AUTO",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 11,
+                          "paddingBottom": 0,
+                          "itemSpacing": 5,
+                          "layoutAlign": "INHERIT",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 255,
+                                "g": 255,
+                                "b": 255
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15466;489:46114",
+                              "name": "Location Included",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 0,
+                              "y": 11,
+                              "width": 122,
+                              "height": 20,
+                              "characters": "Location Included",
+                              "fontSize": 15,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15466;489:46115",
+                              "name": "􀆊",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 127,
+                              "y": 11,
+                              "width": 10,
+                              "height": 20,
+                              "characters": "􀆊",
+                              "fontSize": 15,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Semibold"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 60,
+                                    "g": 60,
+                                    "b": 67
+                                  },
+                                  "opacity": 0.30000001192092896
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15466;3176:16584",
+                      "name": "Close Button",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 356,
+                      "y": 20,
+                      "width": 30,
+                      "height": 30,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "FIXED",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15466;3176:16585",
+                          "name": "Close Button",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": -5,
+                          "width": 30,
+                          "height": 30,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 120,
+                                "g": 120,
+                                "b": 128
+                              },
+                              "opacity": 0.11999999731779099
+                            }
+                          ],
+                          "cornerRadius": 1000,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15466;3176:16585;2522:16894",
+                              "name": "X",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 30,
+                              "height": 30,
+                              "characters": "􀅾",
+                              "fontSize": 16,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Semibold"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 60,
+                                    "g": 60,
+                                    "b": 67
+                                  },
+                                  "opacity": 0.6000000238418579
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    }
+                  ],
+                  "mainComponent": "getMainComponentAsync",
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  }
+                },
+                {
+                  "id": "I1:606;3176:18419;3176:15064",
+                  "name": "Contacts Row",
+                  "type": "FRAME",
+                  "visible": true,
+                  "x": 0,
+                  "y": 96,
+                  "width": 402,
+                  "height": 129,
+                  "layoutMode": "HORIZONTAL",
+                  "primaryAxisSizingMode": "FIXED",
+                  "counterAxisSizingMode": "AUTO",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                  "paddingTop": 21,
+                  "paddingBottom": 28,
+                  "itemSpacing": 26,
+                  "layoutAlign": "STRETCH",
+                  "strokes": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 84,
+                        "g": 84,
+                        "b": 86
+                      },
+                      "opacity": 0.3400000035762787
+                    }
+                  ],
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;3176:18419;3176:15065",
+                      "name": "Contact",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 16,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15065;127:58378",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 26,
+                          "characters": "Sandy Wilder Cheng",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "STRETCH",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15065;127:58385",
+                          "name": "Avatar",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": -1,
+                          "y": -1,
+                          "width": 62,
+                          "height": 62,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 10000,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15065;127:58392",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 62,
+                              "height": 62,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15065;489:51515",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 43,
+                          "y": 44,
+                          "width": 20,
+                          "height": 20,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15065;127:58428",
+                              "name": "Icon",
+                              "type": "INSTANCE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 20,
+                              "height": 20,
+                              "layoutMode": "NONE",
+                              "primaryAxisSizingMode": "AUTO",
+                              "counterAxisSizingMode": "FIXED",
+                              "paddingLeft": 0,
+                              "paddingRight": 0,
+                              "paddingTop": 0,
+                              "paddingBottom": 0,
+                              "itemSpacing": 0,
+                              "layoutAlign": "INHERIT",
+                              "cornerRadius": 0,
+                              "children": [
+                                {
+                                  "id": "I1:606;3176:18419;3176:15065;127:58428;144:76244",
+                                  "name": "Messages",
+                                  "type": "RECTANGLE",
+                                  "visible": true,
+                                  "x": 0,
+                                  "y": 0,
+                                  "width": 20,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "IMAGE",
+                                      "opacity": 1,
+                                      "scaleMode": "FILL"
+                                    }
+                                  ],
+                                  "cornerRadius": 0,
+                                  "constraints": {
+                                    "horizontal": "SCALE",
+                                    "vertical": "SCALE"
+                                  }
+                                }
+                              ],
+                              "mainComponent": "getMainComponentAsync",
+                              "constraints": {
+                                "horizontal": "CENTER",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15066",
+                      "name": "Contact",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 102,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15066;127:58378",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 26,
+                          "characters": "Kevin Leong",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "STRETCH",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15066;127:58385",
+                          "name": "Avatar",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": -1,
+                          "y": -1,
+                          "width": 62,
+                          "height": 62,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 10000,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15066;127:58392",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 62,
+                              "height": 62,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15066;489:51515",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 43,
+                          "y": 44,
+                          "width": 20,
+                          "height": 20,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15066;127:58428",
+                              "name": "Icon",
+                              "type": "INSTANCE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 20,
+                              "height": 20,
+                              "layoutMode": "NONE",
+                              "primaryAxisSizingMode": "AUTO",
+                              "counterAxisSizingMode": "FIXED",
+                              "paddingLeft": 0,
+                              "paddingRight": 0,
+                              "paddingTop": 0,
+                              "paddingBottom": 0,
+                              "itemSpacing": 0,
+                              "layoutAlign": "INHERIT",
+                              "cornerRadius": 0,
+                              "children": [
+                                {
+                                  "id": "I1:606;3176:18419;3176:15066;127:58428;144:76244",
+                                  "name": "Messages",
+                                  "type": "RECTANGLE",
+                                  "visible": true,
+                                  "x": 0,
+                                  "y": 0,
+                                  "width": 20,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "IMAGE",
+                                      "opacity": 1,
+                                      "scaleMode": "FILL"
+                                    }
+                                  ],
+                                  "cornerRadius": 0,
+                                  "constraints": {
+                                    "horizontal": "SCALE",
+                                    "vertical": "SCALE"
+                                  }
+                                }
+                              ],
+                              "mainComponent": "getMainComponentAsync",
+                              "constraints": {
+                                "horizontal": "CENTER",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15067",
+                      "name": "Contact",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 188,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15067;127:58425",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 26,
+                          "characters": "Sandy and Kevin",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "STRETCH",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15067;127:58426",
+                          "name": "Avatar 2",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": -1,
+                          "y": -1,
+                          "width": 44,
+                          "height": 44,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15067;127:58625",
+                              "name": "Subtract",
+                              "type": "BOOLEAN_OPERATION",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 42.9169921875,
+                              "height": 42.9169921875
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15067;127:58427",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 44,
+                              "height": 44,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15067;127:58598",
+                          "name": "Avatar 1",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 17,
+                          "y": 17,
+                          "width": 44,
+                          "height": 44,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 100,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15067;127:58599",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 44,
+                              "height": 44,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15067;489:52356",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 43,
+                          "y": 44,
+                          "width": 20,
+                          "height": 20,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15067;489:52357",
+                              "name": "Icon",
+                              "type": "INSTANCE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 20,
+                              "height": 20,
+                              "layoutMode": "NONE",
+                              "primaryAxisSizingMode": "AUTO",
+                              "counterAxisSizingMode": "FIXED",
+                              "paddingLeft": 0,
+                              "paddingRight": 0,
+                              "paddingTop": 0,
+                              "paddingBottom": 0,
+                              "itemSpacing": 0,
+                              "layoutAlign": "INHERIT",
+                              "cornerRadius": 0,
+                              "children": [
+                                {
+                                  "id": "I1:606;3176:18419;3176:15067;489:52357;144:76244",
+                                  "name": "Messages",
+                                  "type": "RECTANGLE",
+                                  "visible": true,
+                                  "x": 0,
+                                  "y": 0,
+                                  "width": 20,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "IMAGE",
+                                      "opacity": 1,
+                                      "scaleMode": "FILL"
+                                    }
+                                  ],
+                                  "cornerRadius": 0,
+                                  "constraints": {
+                                    "horizontal": "SCALE",
+                                    "vertical": "SCALE"
+                                  }
+                                }
+                              ],
+                              "mainComponent": "getMainComponentAsync",
+                              "constraints": {
+                                "horizontal": "CENTER",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15068",
+                      "name": "Contact",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 274,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15068;127:58378",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 26,
+                          "characters": "Juliana Mejia",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "STRETCH",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15068;127:58385",
+                          "name": "Avatar",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": -1,
+                          "y": -1,
+                          "width": 62,
+                          "height": 62,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 10000,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15068;127:58392",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 62,
+                              "height": 62,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15068;489:51515",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 43,
+                          "y": 44,
+                          "width": 20,
+                          "height": 20,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15068;127:58428",
+                              "name": "Icon",
+                              "type": "INSTANCE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 20,
+                              "height": 20,
+                              "layoutMode": "NONE",
+                              "primaryAxisSizingMode": "AUTO",
+                              "counterAxisSizingMode": "FIXED",
+                              "paddingLeft": 0,
+                              "paddingRight": 0,
+                              "paddingTop": 0,
+                              "paddingBottom": 0,
+                              "itemSpacing": 0,
+                              "layoutAlign": "INHERIT",
+                              "cornerRadius": 0,
+                              "children": [
+                                {
+                                  "id": "I1:606;3176:18419;3176:15068;127:58428;144:76244",
+                                  "name": "Messages",
+                                  "type": "RECTANGLE",
+                                  "visible": true,
+                                  "x": 0,
+                                  "y": 0,
+                                  "width": 20,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "IMAGE",
+                                      "opacity": 1,
+                                      "scaleMode": "FILL"
+                                    }
+                                  ],
+                                  "cornerRadius": 0,
+                                  "constraints": {
+                                    "horizontal": "SCALE",
+                                    "vertical": "SCALE"
+                                  }
+                                }
+                              ],
+                              "mainComponent": "getMainComponentAsync",
+                              "constraints": {
+                                "horizontal": "CENTER",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15069",
+                      "name": "Contact",
+                      "type": "INSTANCE",
+                      "visible": true,
+                      "x": 360,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15069;127:58378",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 26,
+                          "characters": "Greg Apodaca",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "STRETCH",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15069;127:58385",
+                          "name": "Avatar",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": -1,
+                          "y": -1,
+                          "width": 62,
+                          "height": 62,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 10000,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15069;127:58392",
+                              "name": "Avatar Image",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 4.547473508864641e-13,
+                              "width": 62,
+                              "height": 62,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15069;489:51515",
+                          "name": "Frame",
+                          "type": "FRAME",
+                          "visible": true,
+                          "x": 43,
+                          "y": 44,
+                          "width": 20,
+                          "height": 20,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 4,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15069;127:58428",
+                              "name": "Icon",
+                              "type": "INSTANCE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 20,
+                              "height": 20,
+                              "layoutMode": "NONE",
+                              "primaryAxisSizingMode": "AUTO",
+                              "counterAxisSizingMode": "FIXED",
+                              "paddingLeft": 0,
+                              "paddingRight": 0,
+                              "paddingTop": 0,
+                              "paddingBottom": 0,
+                              "itemSpacing": 0,
+                              "layoutAlign": "INHERIT",
+                              "cornerRadius": 0,
+                              "children": [
+                                {
+                                  "id": "I1:606;3176:18419;3176:15069;127:58428;144:76244",
+                                  "name": "Messages",
+                                  "type": "RECTANGLE",
+                                  "visible": true,
+                                  "x": 0,
+                                  "y": 0,
+                                  "width": 20,
+                                  "height": 20,
+                                  "fills": [
+                                    {
+                                      "type": "IMAGE",
+                                      "opacity": 1,
+                                      "scaleMode": "FILL"
+                                    }
+                                  ],
+                                  "cornerRadius": 0,
+                                  "constraints": {
+                                    "horizontal": "SCALE",
+                                    "vertical": "SCALE"
+                                  }
+                                }
+                              ],
+                              "mainComponent": "getMainComponentAsync",
+                              "constraints": {
+                                "horizontal": "CENTER",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "mainComponent": "getMainComponentAsync",
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  }
+                },
+                {
+                  "id": "I1:606;3176:18419;3176:15070",
+                  "name": "App Icon Row",
+                  "type": "FRAME",
+                  "visible": true,
+                  "x": 0,
+                  "y": 225,
+                  "width": 402,
+                  "height": 129,
+                  "layoutMode": "HORIZONTAL",
+                  "primaryAxisSizingMode": "FIXED",
+                  "counterAxisSizingMode": "AUTO",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                  "paddingTop": 21,
+                  "paddingBottom": 28,
+                  "itemSpacing": 26,
+                  "layoutAlign": "STRETCH",
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;3176:18419;3176:15071",
+                      "name": "App 1",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 16,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15072",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 13,
+                          "characters": "AirDrop",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15073",
+                          "name": "Icon",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 60,
+                          "height": 60,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 15,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15073;2402:668",
+                              "name": "Airdrop",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 60,
+                              "height": 60,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15074",
+                      "name": "App 2",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 102,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15075",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 13,
+                          "characters": "Messages",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15076",
+                          "name": "Icon",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 60,
+                          "height": 60,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 15,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15076;2402:811",
+                              "name": "Messages-Light-60x60@3x",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 60,
+                              "height": 60,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15077",
+                      "name": "App 3",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 188,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15078",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 13,
+                          "characters": "Mail",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15079",
+                          "name": "Icon",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 60,
+                          "height": 60,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 15,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15079;2402:832",
+                              "name": "Mail-Light-60x60@3x",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 60,
+                              "height": 60,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15080",
+                      "name": "App 4",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 274,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15081",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 13,
+                          "characters": "Notes",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15082",
+                          "name": "Icon",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 60,
+                          "height": 60,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 15,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15082;2402:790",
+                              "name": "Notes-60x60@3x 1",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 60,
+                              "height": 60,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15083",
+                      "name": "App 5",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 360,
+                      "y": 21,
+                      "width": 60,
+                      "height": 80,
+                      "layoutMode": "NONE",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "INHERIT",
+                      "cornerRadius": 0,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15084",
+                          "name": "App Name",
+                          "type": "TEXT",
+                          "visible": true,
+                          "x": -8,
+                          "y": 67,
+                          "width": 76,
+                          "height": 13,
+                          "characters": "Reminders",
+                          "fontSize": 11,
+                          "fontName": {
+                            "family": "SF Pro",
+                            "style": "Regular"
+                          },
+                          "textAlignHorizontal": "CENTER",
+                          "textAlignVertical": "TOP",
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 0,
+                                "g": 0,
+                                "b": 0
+                              },
+                              "opacity": 1
+                            }
+                          ],
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15085",
+                          "name": "Icon",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 60,
+                          "height": 60,
+                          "layoutMode": "NONE",
+                          "primaryAxisSizingMode": "AUTO",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 0,
+                          "paddingRight": 0,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 0,
+                          "layoutAlign": "INHERIT",
+                          "cornerRadius": 15,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15085;2402:748",
+                              "name": "Reminders-60x60@3x 2",
+                              "type": "RECTANGLE",
+                              "visible": true,
+                              "x": 0,
+                              "y": 0,
+                              "width": 60,
+                              "height": 60,
+                              "fills": [
+                                {
+                                  "type": "IMAGE",
+                                  "opacity": 1,
+                                  "scaleMode": "FILL"
+                                }
+                              ],
+                              "cornerRadius": 0,
+                              "constraints": {
+                                "horizontal": "SCALE",
+                                "vertical": "SCALE"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "CENTER",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  }
+                },
+                {
+                  "id": "I1:606;3176:18419;3176:15086",
+                  "name": "Actions",
+                  "type": "FRAME",
+                  "visible": true,
+                  "x": 0,
+                  "y": 354,
+                  "width": 402,
+                  "height": 454,
+                  "layoutMode": "VERTICAL",
+                  "primaryAxisSizingMode": "AUTO",
+                  "counterAxisSizingMode": "FIXED",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                  "paddingTop": 0,
+                  "paddingBottom": 0,
+                  "itemSpacing": 10,
+                  "layoutAlign": "STRETCH",
+                  "cornerRadius": 0,
+                  "children": [
+                    {
+                      "id": "I1:606;3176:18419;3176:15087",
+                      "name": "Action Group 1",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 16,
+                      "y": 0,
+                      "width": 370,
+                      "height": 50,
+                      "layoutMode": "VERTICAL",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "STRETCH",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "cornerRadius": 10,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15088",
+                          "name": "Action 1",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15088;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 40,
+                              "height": 22,
+                              "characters": "Copy",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15088;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀉁",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15089",
+                      "name": "Action Group 2",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 16,
+                      "y": 60,
+                      "width": 370,
+                      "height": 250,
+                      "layoutMode": "VERTICAL",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "STRETCH",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "cornerRadius": 10,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15090",
+                          "name": "Action 2",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15090;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 148,
+                              "height": 22,
+                              "characters": "Add to Reading List",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15090;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀖆",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15091",
+                          "name": "Action 3",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 50,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15091;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 112,
+                              "height": 22,
+                              "characters": "Add Bookmark",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15091;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀉚",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15092",
+                          "name": "Action 4",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 100,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15092;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 123,
+                              "height": 22,
+                              "characters": "Add to Favorites",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15092;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀋂",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15093",
+                          "name": "Action 5",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 150,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15093;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 99,
+                              "height": 22,
+                              "characters": "Find on Page",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15093;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀊫",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15094",
+                          "name": "Action 6",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 200,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15094;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 157,
+                              "height": 22,
+                              "characters": "Add to Home Screen",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15094;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀑍",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15095",
+                      "name": "Action Group 3",
+                      "type": "FRAME",
+                      "visible": true,
+                      "x": 16,
+                      "y": 320,
+                      "width": 370,
+                      "height": 100,
+                      "layoutMode": "VERTICAL",
+                      "primaryAxisSizingMode": "AUTO",
+                      "counterAxisSizingMode": "FIXED",
+                      "paddingLeft": 0,
+                      "paddingRight": 0,
+                      "paddingTop": 0,
+                      "paddingBottom": 0,
+                      "itemSpacing": 0,
+                      "layoutAlign": "STRETCH",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "cornerRadius": 10,
+                      "children": [
+                        {
+                          "id": "I1:606;3176:18419;3176:15096",
+                          "name": "Action 7",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 0,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15096;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 58,
+                              "height": 22,
+                              "characters": "Markup",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15096;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀉥",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        },
+                        {
+                          "id": "I1:606;3176:18419;3176:15097",
+                          "name": "Action 8",
+                          "type": "INSTANCE",
+                          "visible": true,
+                          "x": 0,
+                          "y": 50,
+                          "width": 370,
+                          "height": 50,
+                          "layoutMode": "HORIZONTAL",
+                          "primaryAxisSizingMode": "FIXED",
+                          "counterAxisSizingMode": "FIXED",
+                          "paddingLeft": 16,
+                          "paddingRight": 11,
+                          "paddingTop": 0,
+                          "paddingBottom": 0,
+                          "itemSpacing": 271,
+                          "layoutAlign": "STRETCH",
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": {
+                                "r": 84,
+                                "g": 84,
+                                "b": 86
+                              },
+                              "opacity": 0.3400000035762787
+                            }
+                          ],
+                          "cornerRadius": 0,
+                          "children": [
+                            {
+                              "id": "I1:606;3176:18419;3176:15097;126:59452",
+                              "name": "Title",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 16,
+                              "y": 14,
+                              "width": 36,
+                              "height": 22,
+                              "characters": "Print",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "LEFT",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            },
+                            {
+                              "id": "I1:606;3176:18419;3176:15097;126:59453",
+                              "name": "Symbol",
+                              "type": "TEXT",
+                              "visible": true,
+                              "x": 315,
+                              "y": 3,
+                              "width": 44,
+                              "height": 44,
+                              "characters": "􀎚",
+                              "fontSize": 17,
+                              "fontName": {
+                                "family": "SF Pro",
+                                "style": "Regular"
+                              },
+                              "textAlignHorizontal": "CENTER",
+                              "textAlignVertical": "CENTER",
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": {
+                                    "r": 0,
+                                    "g": 0,
+                                    "b": 0
+                                  },
+                                  "opacity": 1
+                                }
+                              ],
+                              "constraints": {
+                                "horizontal": "MIN",
+                                "vertical": "MIN"
+                              }
+                            }
+                          ],
+                          "mainComponent": "getMainComponentAsync",
+                          "constraints": {
+                            "horizontal": "MIN",
+                            "vertical": "MIN"
+                          }
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    },
+                    {
+                      "id": "I1:606;3176:18419;3176:15098",
+                      "name": "Edit Actions...",
+                      "type": "TEXT",
+                      "visible": true,
+                      "x": 16,
+                      "y": 430,
+                      "width": 104,
+                      "height": 24,
+                      "characters": "Edit Actions...",
+                      "fontSize": 17,
+                      "fontName": {
+                        "family": "SF Pro",
+                        "style": "Regular"
+                      },
+                      "textAlignHorizontal": "LEFT",
+                      "textAlignVertical": "CENTER",
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": {
+                            "r": 0,
+                            "g": 122,
+                            "b": 255
+                          },
+                          "opacity": 1
+                        }
+                      ],
+                      "constraints": {
+                        "horizontal": "MIN",
+                        "vertical": "MIN"
+                      }
+                    }
+                  ],
+                  "constraints": {
+                    "horizontal": "MIN",
+                    "vertical": "MIN"
+                  }
+                },
+                {
+                  "id": "I1:606;3176:18419;3176:15099",
+                  "name": "Grabber",
+                  "type": "RECTANGLE",
+                  "visible": false,
+                  "x": 182,
+                  "y": 5,
+                  "width": 36,
+                  "height": 5,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": {
+                        "r": 60,
+                        "g": 60,
+                        "b": 67
+                      },
+                      "opacity": 0.30000001192092896
+                    }
+                  ],
+                  "cornerRadius": 2.5,
+                  "constraints": {
+                    "horizontal": "CENTER",
+                    "vertical": "MIN"
+                  }
+                }
+              ],
+              "mainComponent": "getMainComponentAsync",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "MIN"
+              }
+            }
+          ],
+          "constraints": {
+            "horizontal": "STRETCH",
+            "vertical": "STRETCH"
+          }
+        }
+      ],
+      "mainComponent": "getMainComponentAsync",
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      }
+    }
+  ]
+}
